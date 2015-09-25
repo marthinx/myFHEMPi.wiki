@@ -6,6 +6,8 @@ Außerdem sind schon einige Module integriert.
 
 # Installation
 1. das Image von myFHEMPi herunterladen
+2. diskutil list
+`sudo dd bs=1m if=path_of_your_image.img of=/dev/rdiskn`
 
 # Betriebssystem
 **Raspbian**
