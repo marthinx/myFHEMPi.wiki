@@ -22,6 +22,9 @@ Außerdem sind schon einige Module integriert.
 **Raspbian**
 
 Debian Wheezy
+
 Version: May 2015
+
 Release date: 2015-05-05
+
 Kernel version: 3.18
