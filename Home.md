@@ -4,7 +4,7 @@ MyFHEMPi ist ein fertiges Image für eine Raspberry Pi.
 Dieses Image beinhaltet ein Betriebsystem mit der Hausautomatisierungssoftware FHEM bereits integriert.
 Außerdem sind schon einige Module integriert.
 
-# Betriebsystem
+# Betriebssystem
 **Raspbian**
 Debian Wheezy
 
