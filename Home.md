@@ -9,9 +9,13 @@ Außerdem sind schon einige Module integriert.
 2. den USB Stick ermitteln mit
 
 `diskutil list`
+
 3. das image auf die Karte spielen:
 
  `sudo dd bs=1m if=path_of_your_image.img of=/dev/rdiskn`
+
+4. Karte in den Pi einstecken
+
 
 # Betriebssystem
 **Raspbian**
