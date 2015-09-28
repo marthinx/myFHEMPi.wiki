@@ -28,3 +28,10 @@ Version: May 2015
 Release date: 2015-05-05
 
 Kernel version: 3.18
+
+
+# Script herunterladen
+
+wget https://github.com/marthinx/myFHEMPi/blob/master/myfhem.sh
+
+chmod +x myfhem.sh
