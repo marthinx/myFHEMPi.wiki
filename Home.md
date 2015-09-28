@@ -32,6 +32,6 @@ Kernel version: 3.18
 
 # Script herunterladen
 
-wget https://github.com/marthinx/myFHEMPi/blob/master/myfhem.sh
+`wget https://github.com/marthinx/myFHEMPi/blob/master/myfhem.sh`
 
-chmod +x myfhem.sh
+`chmod +x myfhem.sh`
